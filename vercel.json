@@ -1,0 +1,11 @@
+{
+  "installCommand": "npm ci --omit=dev",
+  "buildCommand": "node scripts/vercel-prepare.js",
+  "outputDirectory": "public",
+  "functions": {
+    "api/webhook.js": {
+      "maxDuration": 60,
+      "includeFiles": "{locales/**,banners/dist/**,privacy.html,config.json,sticker_placeholder.webm,emoji_placeholder.webm}"
+    }
+  }
+}
